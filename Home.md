@@ -30,3 +30,5 @@ Imagine you’re teaching a child:
 - Show pictures of cats and dogs.
 - The child slowly learns patterns (fur, ears, sound).
 - Next time, when you show a new animal, the child guesses if it’s a cat or dog.
+
+<img width="1100" height="480" alt="image" src="https://github.com/user-attachments/assets/0bd34aa4-196d-4d57-bb7c-d65919d09977" />
